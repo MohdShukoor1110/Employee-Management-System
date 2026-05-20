@@ -1,0 +1,8 @@
+.table-responsive.bg-primary-subtle {
+    background-color: var(--bs-primary-subtle) !important;
+}
+.table-responsive.bg-primary-subtle .table,
+.table-responsive.bg-primary-subtle .table td,
+.table-responsive.bg-primary-subtle .table th {
+    background-color: transparent !important;
+}

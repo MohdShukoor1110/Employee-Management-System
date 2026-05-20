@@ -1,0 +1,13 @@
+body {
+    background-color: #cfe2ff;
+}
+.default {
+    background-color: #cfe2ff;
+}
+
+.background-image-layout {
+    background-image: url('./Images/Background-1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
